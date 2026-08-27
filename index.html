@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048</title>
+  </head>
+  <body>
+    <div class="spiel-layout">
+      <h1>2048</h1>
+      <div class="spielbereich">
+        <div class="kopfzeile">
+          <p>Punktestand: <span id="punktestand">0</span></p>
+          <p>Bestpunktzahl: <span id="bestpunktzahl">0</span></p>
+          <button id="neues-spiel">Neues Spiel</button>
+        </div>
+        <div class="spielfeld">
+          <div class="zelle" id="zelle-0"></div>
+          <div class="zelle" id="zelle-1"></div>
+          <div class="zelle" id="zelle-2"></div>
+          <div class="zelle" id="zelle-3"></div>
+          <div class="zelle" id="zelle-4"></div>
+          <div class="zelle" id="zelle-5"></div>
+          <div class="zelle" id="zelle-6"></div>
+          <div class="zelle" id="zelle-7"></div>
+          <div class="zelle" id="zelle-8"></div>
+          <div class="zelle" id="zelle-9"></div>
+          <div class="zelle" id="zelle-10"></div>
+          <div class="zelle" id="zelle-11"></div>
+          <div class="zelle" id="zelle-12"></div>
+          <div class="zelle" id="zelle-13"></div>
+          <div class="zelle" id="zelle-14"></div>
+          <div class="zelle" id="zelle-15"></div>
+        </div>
+        <div id="spielende-overlay" hidden>
+          <div class="spielende-karte">
+            <h2>Spiel vorbei!</h2>
+            <p>Dein Punktestand: <span id="endpunktestand">0</span></p>
+            <button id="nochmal-spielen">Noch einmal spielen</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
