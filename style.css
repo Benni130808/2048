@@ -1,8 +1,24 @@
+:root {
+  --farbe-2: #eee4da;
+  --farbe-4: #ede0c8;
+  --farbe-8: #f2b179;
+  --farbe-16: #f59563;
+  --farbe-32: #f67c5f;
+  --farbe-64: #f65e3b;
+  --farbe-128: #edcf72;
+  --farbe-256: #edcc61;
+  --farbe-512: #edc850;
+  --farbe-1024: #edc53f;
+  --farbe-2048: #edc22e;
+}
+:root {
+  --spielfeld-breite: 400px;
+}
 .spielfeld {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-gap: 10px;
-  width: min(400px, calc(100vw - 32px));
+  width: var(--spielfeld-breite);
   aspect-ratio: 1 / 1;
   margin: auto;
   box-sizing: border-box;
@@ -28,47 +44,47 @@
   background-color: #ccc;
 }
 .zelle-2 {
-  background-color: #eee4da;
+  background-color: var(--farbe-2);
   color: #776e65;
 }
 .zelle-4 {
-  background-color: #ede0c8;
+  background-color: var(--farbe-4);
   color: #776e65;
 }
 .zelle-8 {
-  background-color: #f2b179;
+  background-color: var(--farbe-8);
   color: #f9f6f2;
 }
 .zelle-16 {
-  background-color: #f59563;
+  background-color: var(--farbe-16);
   color: #f9f6f2;
 }
 .zelle-32 {
-  background-color: #f67c5f;
+  background-color: var(--farbe-32);
   color: #f9f6f2;
 }
 .zelle-64 {
-  background-color: #f65e3b;
+  background-color: var(--farbe-64);
   color: #f9f6f2;
 }
 .zelle-128 {
-  background-color: #edcf72;
+  background-color: var(--farbe-128);
   color: #f9f6f2;
 }
 .zelle-256 {
-  background-color: #edcc61;
+  background-color: var(--farbe-256);
   color: #f9f6f2;
 }
 .zelle-512 {
-  background-color: #edc850;
+  background-color: var(--farbe-512);
   color: #f9f6f2;
 }
 .zelle-1024 {
-  background-color: #edc53f;
+  background-color: var(--farbe-1024);
   color: #f9f6f2;
 }
 .zelle-2048 {
-  background-color: #edc22e;
+  background-color: var(--farbe-2048);
   color: #f9f6f2;
 }
 body {
@@ -77,7 +93,7 @@ body {
   color: #776e65;
 }
 .kopfzeile {
-  width: min(400px, calc(100vw - 32px));
+  width: var(--spielfeld-breite);
   margin: 30px auto 20px;
   display: flex;
   justify-content: space-between;
@@ -144,7 +160,7 @@ body {
   margin: 30px auto;
 }
 .spielbereich {
-  width: min(400px, calc(100vw - 32px));
+  width: var(--spielfeld-breite);
   position: relative;
 }
 #spielende-overlay {
